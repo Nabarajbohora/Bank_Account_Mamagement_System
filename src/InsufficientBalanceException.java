@@ -1,4 +1,8 @@
-package PACKAGE_NAME;
+public class InsufficientBalanceException extends Throwable {
 
-public class InsufficientBalanceException {
-}
+        public InsufficientBalanceException(String message) {
+            super(message);
+        }
+
+    }
+
